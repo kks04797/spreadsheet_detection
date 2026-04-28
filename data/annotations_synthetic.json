@@ -1,0 +1,3728 @@
+[
+  {
+    "file": "data/synthetic/synthetic_0000.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 49,
+        "col_min": 25,
+        "row_max": 54,
+        "col_max": 29
+      },
+      {
+        "row_min": 19,
+        "col_min": 22,
+        "row_max": 39,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0001.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 3,
+        "col_min": 18,
+        "row_max": 16,
+        "col_max": 25
+      },
+      {
+        "row_min": 34,
+        "col_min": 23,
+        "row_max": 49,
+        "col_max": 25
+      },
+      {
+        "row_min": 2,
+        "col_min": 8,
+        "row_max": 19,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0002.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 33,
+        "col_min": 18,
+        "row_max": 55,
+        "col_max": 26
+      },
+      {
+        "row_min": 5,
+        "col_min": 3,
+        "row_max": 20,
+        "col_max": 10
+      },
+      {
+        "row_min": 4,
+        "col_min": 25,
+        "row_max": 21,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0003.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 29,
+        "col_min": 7,
+        "row_max": 53,
+        "col_max": 18
+      },
+      {
+        "row_min": 38,
+        "col_min": 33,
+        "row_max": 61,
+        "col_max": 38
+      },
+      {
+        "row_min": 17,
+        "col_min": 27,
+        "row_max": 33,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0004.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 39,
+        "col_min": 2,
+        "row_max": 61,
+        "col_max": 5
+      },
+      {
+        "row_min": 0,
+        "col_min": 13,
+        "row_max": 17,
+        "col_max": 23
+      },
+      {
+        "row_min": 58,
+        "col_min": 12,
+        "row_max": 65,
+        "col_max": 20
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0005.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 56,
+        "col_min": 27,
+        "row_max": 75,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0006.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 14,
+        "row_max": 71,
+        "col_max": 24
+      },
+      {
+        "row_min": 1,
+        "col_min": 18,
+        "row_max": 16,
+        "col_max": 27
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0007.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 13,
+        "col_min": 19,
+        "row_max": 26,
+        "col_max": 29
+      },
+      {
+        "row_min": 53,
+        "col_min": 30,
+        "row_max": 68,
+        "col_max": 32
+      },
+      {
+        "row_min": 54,
+        "col_min": 22,
+        "row_max": 72,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0008.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 47,
+        "col_min": 20,
+        "row_max": 64,
+        "col_max": 27
+      },
+      {
+        "row_min": 18,
+        "col_min": 24,
+        "row_max": 41,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0009.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 15,
+        "col_min": 0,
+        "row_max": 20,
+        "col_max": 10
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0010.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 38,
+        "col_min": 27,
+        "row_max": 45,
+        "col_max": 38
+      },
+      {
+        "row_min": 53,
+        "col_min": 37,
+        "row_max": 75,
+        "col_max": 39
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0011.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 58,
+        "col_min": 12,
+        "row_max": 72,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0012.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 24,
+        "col_min": 15,
+        "row_max": 41,
+        "col_max": 21
+      },
+      {
+        "row_min": 50,
+        "col_min": 34,
+        "row_max": 71,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0013.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 40,
+        "col_min": 0,
+        "row_max": 45,
+        "col_max": 8
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0014.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 29,
+        "col_min": 14,
+        "row_max": 48,
+        "col_max": 22
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0015.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 56,
+        "col_min": 6,
+        "row_max": 63,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0016.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 61,
+        "col_min": 22,
+        "row_max": 74,
+        "col_max": 31
+      },
+      {
+        "row_min": 50,
+        "col_min": 36,
+        "row_max": 66,
+        "col_max": 39
+      },
+      {
+        "row_min": 28,
+        "col_min": 4,
+        "row_max": 46,
+        "col_max": 10
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0017.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 1,
+        "col_min": 32,
+        "row_max": 8,
+        "col_max": 38
+      },
+      {
+        "row_min": 34,
+        "col_min": 17,
+        "row_max": 56,
+        "col_max": 28
+      },
+      {
+        "row_min": 14,
+        "col_min": 4,
+        "row_max": 33,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0018.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 3,
+        "col_min": 8,
+        "row_max": 21,
+        "col_max": 14
+      },
+      {
+        "row_min": 66,
+        "col_min": 4,
+        "row_max": 74,
+        "col_max": 8
+      },
+      {
+        "row_min": 39,
+        "col_min": 5,
+        "row_max": 54,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0019.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 29,
+        "col_min": 19,
+        "row_max": 43,
+        "col_max": 30
+      },
+      {
+        "row_min": 22,
+        "col_min": 5,
+        "row_max": 46,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0020.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 23,
+        "col_min": 8,
+        "row_max": 40,
+        "col_max": 19
+      },
+      {
+        "row_min": 28,
+        "col_min": 2,
+        "row_max": 50,
+        "col_max": 4
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0021.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 40,
+        "col_min": 3,
+        "row_max": 61,
+        "col_max": 10
+      },
+      {
+        "row_min": 30,
+        "col_min": 15,
+        "row_max": 46,
+        "col_max": 25
+      },
+      {
+        "row_min": 15,
+        "col_min": 1,
+        "row_max": 33,
+        "col_max": 3
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0022.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 19,
+        "col_min": 2,
+        "row_max": 36,
+        "col_max": 5
+      },
+      {
+        "row_min": 18,
+        "col_min": 33,
+        "row_max": 42,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0023.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 26,
+        "col_min": 33,
+        "row_max": 42,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0024.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 19,
+        "col_min": 32,
+        "row_max": 35,
+        "col_max": 34
+      },
+      {
+        "row_min": 48,
+        "col_min": 33,
+        "row_max": 69,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0025.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 12,
+        "row_max": 40,
+        "col_max": 22
+      },
+      {
+        "row_min": 51,
+        "col_min": 16,
+        "row_max": 62,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0026.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 53,
+        "col_min": 2,
+        "row_max": 60,
+        "col_max": 12
+      },
+      {
+        "row_min": 57,
+        "col_min": 28,
+        "row_max": 78,
+        "col_max": 34
+      },
+      {
+        "row_min": 70,
+        "col_min": 12,
+        "row_max": 77,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0027.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 20,
+        "col_min": 24,
+        "row_max": 36,
+        "col_max": 35
+      },
+      {
+        "row_min": 40,
+        "col_min": 2,
+        "row_max": 63,
+        "col_max": 8
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0028.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 38,
+        "col_min": 11,
+        "row_max": 57,
+        "col_max": 13
+      },
+      {
+        "row_min": 8,
+        "col_min": 4,
+        "row_max": 18,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0029.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 36,
+        "col_min": 1,
+        "row_max": 48,
+        "col_max": 11
+      },
+      {
+        "row_min": 26,
+        "col_min": 28,
+        "row_max": 42,
+        "col_max": 38
+      },
+      {
+        "row_min": 50,
+        "col_min": 21,
+        "row_max": 67,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0030.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 17,
+        "col_min": 12,
+        "row_max": 35,
+        "col_max": 17
+      },
+      {
+        "row_min": 39,
+        "col_min": 7,
+        "row_max": 60,
+        "col_max": 14
+      },
+      {
+        "row_min": 17,
+        "col_min": 1,
+        "row_max": 39,
+        "col_max": 4
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0031.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 19,
+        "col_min": 26,
+        "row_max": 32,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0032.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 22,
+        "col_min": 9,
+        "row_max": 36,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0033.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 52,
+        "col_min": 24,
+        "row_max": 64,
+        "col_max": 27
+      },
+      {
+        "row_min": 7,
+        "col_min": 27,
+        "row_max": 30,
+        "col_max": 37
+      },
+      {
+        "row_min": 18,
+        "col_min": 12,
+        "row_max": 31,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0034.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 26,
+        "col_min": 16,
+        "row_max": 41,
+        "col_max": 25
+      },
+      {
+        "row_min": 60,
+        "col_min": 15,
+        "row_max": 71,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0035.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 7,
+        "row_max": 75,
+        "col_max": 13
+      },
+      {
+        "row_min": 9,
+        "col_min": 12,
+        "row_max": 30,
+        "col_max": 20
+      },
+      {
+        "row_min": 45,
+        "col_min": 3,
+        "row_max": 54,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0036.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 13,
+        "col_min": 11,
+        "row_max": 22,
+        "col_max": 18
+      },
+      {
+        "row_min": 28,
+        "col_min": 11,
+        "row_max": 42,
+        "col_max": 17
+      },
+      {
+        "row_min": 0,
+        "col_min": 10,
+        "row_max": 7,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0037.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 27,
+        "col_min": 3,
+        "row_max": 33,
+        "col_max": 13
+      },
+      {
+        "row_min": 7,
+        "col_min": 26,
+        "row_max": 29,
+        "col_max": 29
+      },
+      {
+        "row_min": 19,
+        "col_min": 35,
+        "row_max": 28,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0038.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 24,
+        "col_min": 12,
+        "row_max": 35,
+        "col_max": 18
+      },
+      {
+        "row_min": 48,
+        "col_min": 26,
+        "row_max": 70,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0039.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 28,
+        "col_min": 3,
+        "row_max": 40,
+        "col_max": 12
+      },
+      {
+        "row_min": 15,
+        "col_min": 0,
+        "row_max": 24,
+        "col_max": 8
+      },
+      {
+        "row_min": 59,
+        "col_min": 6,
+        "row_max": 77,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0040.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 6,
+        "row_max": 78,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0041.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 36,
+        "col_min": 9,
+        "row_max": 57,
+        "col_max": 11
+      },
+      {
+        "row_min": 37,
+        "col_min": 15,
+        "row_max": 45,
+        "col_max": 26
+      },
+      {
+        "row_min": 58,
+        "col_min": 23,
+        "row_max": 71,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0042.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 36,
+        "col_min": 28,
+        "row_max": 47,
+        "col_max": 36
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0043.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 41,
+        "col_min": 4,
+        "row_max": 59,
+        "col_max": 12
+      },
+      {
+        "row_min": 26,
+        "col_min": 25,
+        "row_max": 43,
+        "col_max": 35
+      },
+      {
+        "row_min": 1,
+        "col_min": 21,
+        "row_max": 18,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0044.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 15,
+        "row_max": 18,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0045.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 30,
+        "col_min": 32,
+        "row_max": 48,
+        "col_max": 34
+      },
+      {
+        "row_min": 60,
+        "col_min": 18,
+        "row_max": 70,
+        "col_max": 22
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0046.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 10,
+        "col_min": 24,
+        "row_max": 23,
+        "col_max": 34
+      },
+      {
+        "row_min": 45,
+        "col_min": 27,
+        "row_max": 68,
+        "col_max": 37
+      },
+      {
+        "row_min": 23,
+        "col_min": 7,
+        "row_max": 47,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0047.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 38,
+        "col_min": 5,
+        "row_max": 53,
+        "col_max": 11
+      },
+      {
+        "row_min": 21,
+        "col_min": 20,
+        "row_max": 41,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0048.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 43,
+        "col_min": 9,
+        "row_max": 58,
+        "col_max": 14
+      },
+      {
+        "row_min": 25,
+        "col_min": 17,
+        "row_max": 38,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0049.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 60,
+        "col_min": 16,
+        "row_max": 65,
+        "col_max": 20
+      },
+      {
+        "row_min": 49,
+        "col_min": 1,
+        "row_max": 72,
+        "col_max": 4
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0050.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 65,
+        "col_min": 3,
+        "row_max": 71,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0051.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 42,
+        "col_min": 6,
+        "row_max": 61,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0052.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 11,
+        "row_max": 61,
+        "col_max": 20
+      },
+      {
+        "row_min": 25,
+        "col_min": 20,
+        "row_max": 29,
+        "col_max": 27
+      },
+      {
+        "row_min": 10,
+        "col_min": 0,
+        "row_max": 32,
+        "col_max": 5
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0053.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 47,
+        "col_min": 10,
+        "row_max": 64,
+        "col_max": 20
+      },
+      {
+        "row_min": 5,
+        "col_min": 28,
+        "row_max": 13,
+        "col_max": 34
+      },
+      {
+        "row_min": 13,
+        "col_min": 11,
+        "row_max": 23,
+        "col_max": 17
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0054.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 28,
+        "col_min": 12,
+        "row_max": 35,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0055.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 29,
+        "col_min": 28,
+        "row_max": 53,
+        "col_max": 30
+      },
+      {
+        "row_min": 43,
+        "col_min": 7,
+        "row_max": 63,
+        "col_max": 16
+      },
+      {
+        "row_min": 62,
+        "col_min": 28,
+        "row_max": 71,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0056.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 56,
+        "col_min": 0,
+        "row_max": 76,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0057.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 3,
+        "col_min": 22,
+        "row_max": 14,
+        "col_max": 33
+      },
+      {
+        "row_min": 26,
+        "col_min": 21,
+        "row_max": 48,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0058.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 15,
+        "col_min": 1,
+        "row_max": 21,
+        "col_max": 5
+      },
+      {
+        "row_min": 22,
+        "col_min": 25,
+        "row_max": 26,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0059.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 16,
+        "col_min": 2,
+        "row_max": 22,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0060.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 24,
+        "col_min": 18,
+        "row_max": 31,
+        "col_max": 29
+      },
+      {
+        "row_min": 39,
+        "col_min": 21,
+        "row_max": 55,
+        "col_max": 26
+      },
+      {
+        "row_min": 41,
+        "col_min": 7,
+        "row_max": 63,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0061.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 17,
+        "row_max": 38,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0062.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 42,
+        "col_min": 16,
+        "row_max": 60,
+        "col_max": 21
+      },
+      {
+        "row_min": 30,
+        "col_min": 25,
+        "row_max": 34,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0063.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 15,
+        "row_max": 23,
+        "col_max": 19
+      },
+      {
+        "row_min": 25,
+        "col_min": 26,
+        "row_max": 42,
+        "col_max": 31
+      },
+      {
+        "row_min": 63,
+        "col_min": 9,
+        "row_max": 68,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0064.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 11,
+        "col_min": 6,
+        "row_max": 32,
+        "col_max": 8
+      },
+      {
+        "row_min": 46,
+        "col_min": 30,
+        "row_max": 52,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0065.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 55,
+        "col_min": 16,
+        "row_max": 77,
+        "col_max": 24
+      },
+      {
+        "row_min": 8,
+        "col_min": 11,
+        "row_max": 26,
+        "col_max": 17
+      },
+      {
+        "row_min": 39,
+        "col_min": 25,
+        "row_max": 46,
+        "col_max": 27
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0066.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 67,
+        "col_min": 29,
+        "row_max": 76,
+        "col_max": 32
+      },
+      {
+        "row_min": 33,
+        "col_min": 4,
+        "row_max": 44,
+        "col_max": 6
+      },
+      {
+        "row_min": 45,
+        "col_min": 26,
+        "row_max": 52,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0067.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 30,
+        "col_min": 5,
+        "row_max": 53,
+        "col_max": 10
+      },
+      {
+        "row_min": 40,
+        "col_min": 27,
+        "row_max": 49,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0068.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 35,
+        "col_min": 21,
+        "row_max": 51,
+        "col_max": 26
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0069.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 30,
+        "col_min": 28,
+        "row_max": 35,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0070.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 30,
+        "col_min": 15,
+        "row_max": 51,
+        "col_max": 26
+      },
+      {
+        "row_min": 38,
+        "col_min": 37,
+        "row_max": 61,
+        "col_max": 39
+      },
+      {
+        "row_min": 47,
+        "col_min": 2,
+        "row_max": 71,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0071.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 7,
+        "col_min": 21,
+        "row_max": 14,
+        "col_max": 23
+      },
+      {
+        "row_min": 7,
+        "col_min": 28,
+        "row_max": 18,
+        "col_max": 33
+      },
+      {
+        "row_min": 30,
+        "col_min": 9,
+        "row_max": 45,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0072.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 40,
+        "col_min": 18,
+        "row_max": 61,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0073.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 25,
+        "row_max": 30,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0074.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 35,
+        "col_min": 28,
+        "row_max": 51,
+        "col_max": 34
+      },
+      {
+        "row_min": 49,
+        "col_min": 13,
+        "row_max": 62,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0075.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 32,
+        "col_min": 0,
+        "row_max": 39,
+        "col_max": 11
+      },
+      {
+        "row_min": 43,
+        "col_min": 19,
+        "row_max": 55,
+        "col_max": 25
+      },
+      {
+        "row_min": 8,
+        "col_min": 8,
+        "row_max": 14,
+        "col_max": 17
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0076.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 26,
+        "col_min": 21,
+        "row_max": 36,
+        "col_max": 31
+      },
+      {
+        "row_min": 54,
+        "col_min": 3,
+        "row_max": 75,
+        "col_max": 8
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0077.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 13,
+        "row_max": 52,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0078.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 47,
+        "col_min": 12,
+        "row_max": 69,
+        "col_max": 22
+      },
+      {
+        "row_min": 1,
+        "col_min": 8,
+        "row_max": 6,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0079.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 33,
+        "col_min": 13,
+        "row_max": 43,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0080.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 50,
+        "col_min": 33,
+        "row_max": 64,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0081.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 27,
+        "col_min": 21,
+        "row_max": 38,
+        "col_max": 28
+      },
+      {
+        "row_min": 25,
+        "col_min": 31,
+        "row_max": 35,
+        "col_max": 35
+      },
+      {
+        "row_min": 10,
+        "col_min": 10,
+        "row_max": 34,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0082.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 9,
+        "row_max": 75,
+        "col_max": 19
+      },
+      {
+        "row_min": 20,
+        "col_min": 17,
+        "row_max": 41,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0083.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 32,
+        "col_min": 10,
+        "row_max": 42,
+        "col_max": 19
+      },
+      {
+        "row_min": 11,
+        "col_min": 24,
+        "row_max": 29,
+        "col_max": 27
+      },
+      {
+        "row_min": 11,
+        "col_min": 8,
+        "row_max": 20,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0084.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 50,
+        "col_min": 10,
+        "row_max": 60,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0085.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 19,
+        "col_min": 19,
+        "row_max": 43,
+        "col_max": 21
+      },
+      {
+        "row_min": 12,
+        "col_min": 10,
+        "row_max": 35,
+        "col_max": 14
+      },
+      {
+        "row_min": 70,
+        "col_min": 28,
+        "row_max": 77,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0086.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 34,
+        "col_min": 32,
+        "row_max": 55,
+        "col_max": 34
+      },
+      {
+        "row_min": 36,
+        "col_min": 15,
+        "row_max": 43,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0087.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 61,
+        "col_min": 1,
+        "row_max": 79,
+        "col_max": 9
+      },
+      {
+        "row_min": 55,
+        "col_min": 24,
+        "row_max": 66,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0088.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 34,
+        "col_min": 11,
+        "row_max": 50,
+        "col_max": 21
+      },
+      {
+        "row_min": 58,
+        "col_min": 25,
+        "row_max": 75,
+        "col_max": 33
+      },
+      {
+        "row_min": 59,
+        "col_min": 9,
+        "row_max": 72,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0089.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 7,
+        "row_max": 57,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0090.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 52,
+        "col_min": 13,
+        "row_max": 62,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0091.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 5,
+        "col_min": 25,
+        "row_max": 25,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0092.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 55,
+        "col_min": 20,
+        "row_max": 73,
+        "col_max": 31
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0093.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 2,
+        "col_min": 26,
+        "row_max": 12,
+        "col_max": 28
+      },
+      {
+        "row_min": 20,
+        "col_min": 26,
+        "row_max": 42,
+        "col_max": 31
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0094.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 48,
+        "col_min": 23,
+        "row_max": 53,
+        "col_max": 33
+      },
+      {
+        "row_min": 37,
+        "col_min": 15,
+        "row_max": 44,
+        "col_max": 20
+      },
+      {
+        "row_min": 69,
+        "col_min": 25,
+        "row_max": 75,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0095.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 32,
+        "col_min": 0,
+        "row_max": 38,
+        "col_max": 3
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0096.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 54,
+        "col_min": 11,
+        "row_max": 62,
+        "col_max": 16
+      },
+      {
+        "row_min": 2,
+        "col_min": 17,
+        "row_max": 21,
+        "col_max": 27
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0097.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 52,
+        "col_min": 12,
+        "row_max": 72,
+        "col_max": 20
+      },
+      {
+        "row_min": 62,
+        "col_min": 33,
+        "row_max": 69,
+        "col_max": 36
+      },
+      {
+        "row_min": 44,
+        "col_min": 23,
+        "row_max": 51,
+        "col_max": 26
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0098.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 64,
+        "col_min": 24,
+        "row_max": 75,
+        "col_max": 30
+      },
+      {
+        "row_min": 20,
+        "col_min": 2,
+        "row_max": 30,
+        "col_max": 4
+      },
+      {
+        "row_min": 34,
+        "col_min": 6,
+        "row_max": 44,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0099.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 50,
+        "col_min": 23,
+        "row_max": 60,
+        "col_max": 26
+      },
+      {
+        "row_min": 13,
+        "col_min": 5,
+        "row_max": 28,
+        "col_max": 14
+      },
+      {
+        "row_min": 26,
+        "col_min": 31,
+        "row_max": 47,
+        "col_max": 34
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0100.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 6,
+        "row_max": 14,
+        "col_max": 14
+      },
+      {
+        "row_min": 42,
+        "col_min": 0,
+        "row_max": 51,
+        "col_max": 4
+      },
+      {
+        "row_min": 44,
+        "col_min": 25,
+        "row_max": 51,
+        "col_max": 28
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0101.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 45,
+        "col_min": 6,
+        "row_max": 54,
+        "col_max": 13
+      },
+      {
+        "row_min": 40,
+        "col_min": 0,
+        "row_max": 64,
+        "col_max": 3
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0102.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 62,
+        "col_min": 19,
+        "row_max": 70,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0103.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 42,
+        "col_min": 17,
+        "row_max": 64,
+        "col_max": 26
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0104.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 0,
+        "col_min": 31,
+        "row_max": 18,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0105.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 53,
+        "col_min": 11,
+        "row_max": 68,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0106.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 45,
+        "col_min": 13,
+        "row_max": 51,
+        "col_max": 19
+      },
+      {
+        "row_min": 45,
+        "col_min": 27,
+        "row_max": 60,
+        "col_max": 38
+      },
+      {
+        "row_min": 53,
+        "col_min": 1,
+        "row_max": 76,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0107.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 63,
+        "col_min": 16,
+        "row_max": 68,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0108.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 3,
+        "col_min": 17,
+        "row_max": 15,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0109.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 15,
+        "col_min": 7,
+        "row_max": 28,
+        "col_max": 11
+      },
+      {
+        "row_min": 57,
+        "col_min": 23,
+        "row_max": 75,
+        "col_max": 30
+      },
+      {
+        "row_min": 26,
+        "col_min": 20,
+        "row_max": 36,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0110.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 5,
+        "col_min": 4,
+        "row_max": 14,
+        "col_max": 15
+      },
+      {
+        "row_min": 0,
+        "col_min": 25,
+        "row_max": 15,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0111.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 36,
+        "col_min": 8,
+        "row_max": 55,
+        "col_max": 17
+      },
+      {
+        "row_min": 8,
+        "col_min": 27,
+        "row_max": 30,
+        "col_max": 35
+      },
+      {
+        "row_min": 51,
+        "col_min": 29,
+        "row_max": 68,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0112.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 54,
+        "col_min": 17,
+        "row_max": 76,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0113.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 67,
+        "col_min": 23,
+        "row_max": 78,
+        "col_max": 29
+      },
+      {
+        "row_min": 41,
+        "col_min": 31,
+        "row_max": 47,
+        "col_max": 36
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0114.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 1,
+        "col_min": 9,
+        "row_max": 20,
+        "col_max": 17
+      },
+      {
+        "row_min": 32,
+        "col_min": 1,
+        "row_max": 50,
+        "col_max": 4
+      },
+      {
+        "row_min": 68,
+        "col_min": 25,
+        "row_max": 76,
+        "col_max": 28
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0115.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 8,
+        "col_min": 6,
+        "row_max": 16,
+        "col_max": 12
+      },
+      {
+        "row_min": 54,
+        "col_min": 2,
+        "row_max": 67,
+        "col_max": 4
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0116.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 62,
+        "col_min": 0,
+        "row_max": 78,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0117.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 15,
+        "col_min": 13,
+        "row_max": 38,
+        "col_max": 20
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0118.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 8,
+        "row_max": 56,
+        "col_max": 18
+      },
+      {
+        "row_min": 45,
+        "col_min": 1,
+        "row_max": 59,
+        "col_max": 4
+      },
+      {
+        "row_min": 47,
+        "col_min": 29,
+        "row_max": 65,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0119.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 23,
+        "col_min": 31,
+        "row_max": 37,
+        "col_max": 35
+      },
+      {
+        "row_min": 63,
+        "col_min": 26,
+        "row_max": 67,
+        "col_max": 37
+      },
+      {
+        "row_min": 23,
+        "col_min": 13,
+        "row_max": 36,
+        "col_max": 22
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0120.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 11,
+        "col_min": 19,
+        "row_max": 21,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0121.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 22,
+        "row_max": 52,
+        "col_max": 29
+      },
+      {
+        "row_min": 20,
+        "col_min": 24,
+        "row_max": 31,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0122.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 67,
+        "col_min": 8,
+        "row_max": 71,
+        "col_max": 18
+      },
+      {
+        "row_min": 40,
+        "col_min": 8,
+        "row_max": 44,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0123.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 70,
+        "col_min": 24,
+        "row_max": 74,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0124.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 12,
+        "col_min": 20,
+        "row_max": 23,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0125.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 27,
+        "row_max": 29,
+        "col_max": 34
+      },
+      {
+        "row_min": 0,
+        "col_min": 8,
+        "row_max": 6,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0126.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 57,
+        "col_min": 5,
+        "row_max": 69,
+        "col_max": 13
+      },
+      {
+        "row_min": 38,
+        "col_min": 34,
+        "row_max": 45,
+        "col_max": 38
+      },
+      {
+        "row_min": 19,
+        "col_min": 10,
+        "row_max": 28,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0127.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 22,
+        "col_min": 19,
+        "row_max": 28,
+        "col_max": 29
+      },
+      {
+        "row_min": 63,
+        "col_min": 4,
+        "row_max": 73,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0128.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 17,
+        "col_min": 13,
+        "row_max": 24,
+        "col_max": 23
+      },
+      {
+        "row_min": 16,
+        "col_min": 26,
+        "row_max": 26,
+        "col_max": 30
+      },
+      {
+        "row_min": 30,
+        "col_min": 29,
+        "row_max": 34,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0129.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 1,
+        "col_min": 15,
+        "row_max": 6,
+        "col_max": 21
+      },
+      {
+        "row_min": 50,
+        "col_min": 18,
+        "row_max": 65,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0130.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 24,
+        "col_min": 6,
+        "row_max": 36,
+        "col_max": 13
+      },
+      {
+        "row_min": 22,
+        "col_min": 24,
+        "row_max": 45,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0131.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 11,
+        "row_max": 28,
+        "col_max": 19
+      },
+      {
+        "row_min": 31,
+        "col_min": 32,
+        "row_max": 54,
+        "col_max": 37
+      },
+      {
+        "row_min": 38,
+        "col_min": 16,
+        "row_max": 57,
+        "col_max": 21
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0132.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 26,
+        "col_min": 6,
+        "row_max": 42,
+        "col_max": 10
+      },
+      {
+        "row_min": 54,
+        "col_min": 2,
+        "row_max": 70,
+        "col_max": 9
+      },
+      {
+        "row_min": 25,
+        "col_min": 28,
+        "row_max": 38,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0133.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 26,
+        "col_min": 15,
+        "row_max": 39,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0134.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 33,
+        "col_min": 31,
+        "row_max": 41,
+        "col_max": 38
+      },
+      {
+        "row_min": 25,
+        "col_min": 11,
+        "row_max": 38,
+        "col_max": 15
+      },
+      {
+        "row_min": 20,
+        "col_min": 22,
+        "row_max": 26,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0135.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 39,
+        "col_min": 8,
+        "row_max": 44,
+        "col_max": 10
+      },
+      {
+        "row_min": 10,
+        "col_min": 30,
+        "row_max": 27,
+        "col_max": 38
+      },
+      {
+        "row_min": 53,
+        "col_min": 25,
+        "row_max": 65,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0136.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 17,
+        "col_min": 14,
+        "row_max": 39,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0137.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 19,
+        "col_min": 15,
+        "row_max": 31,
+        "col_max": 26
+      },
+      {
+        "row_min": 57,
+        "col_min": 14,
+        "row_max": 79,
+        "col_max": 25
+      },
+      {
+        "row_min": 23,
+        "col_min": 7,
+        "row_max": 31,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0138.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 40,
+        "col_min": 5,
+        "row_max": 54,
+        "col_max": 8
+      },
+      {
+        "row_min": 7,
+        "col_min": 31,
+        "row_max": 27,
+        "col_max": 33
+      },
+      {
+        "row_min": 50,
+        "col_min": 29,
+        "row_max": 55,
+        "col_max": 37
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0139.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 27,
+        "row_max": 16,
+        "col_max": 32
+      },
+      {
+        "row_min": 43,
+        "col_min": 18,
+        "row_max": 58,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0140.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 64,
+        "col_min": 25,
+        "row_max": 79,
+        "col_max": 31
+      },
+      {
+        "row_min": 16,
+        "col_min": 24,
+        "row_max": 35,
+        "col_max": 31
+      },
+      {
+        "row_min": 70,
+        "col_min": 0,
+        "row_max": 78,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0141.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 4,
+        "col_min": 19,
+        "row_max": 18,
+        "col_max": 26
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0142.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 7,
+        "col_min": 31,
+        "row_max": 31,
+        "col_max": 33
+      },
+      {
+        "row_min": 1,
+        "col_min": 6,
+        "row_max": 20,
+        "col_max": 16
+      },
+      {
+        "row_min": 30,
+        "col_min": 22,
+        "row_max": 35,
+        "col_max": 24
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0143.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 25,
+        "col_min": 28,
+        "row_max": 44,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0144.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 20,
+        "row_max": 53,
+        "col_max": 31
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0145.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 63,
+        "col_min": 5,
+        "row_max": 67,
+        "col_max": 15
+      },
+      {
+        "row_min": 41,
+        "col_min": 0,
+        "row_max": 59,
+        "col_max": 5
+      },
+      {
+        "row_min": 27,
+        "col_min": 8,
+        "row_max": 33,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0146.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 38,
+        "col_min": 19,
+        "row_max": 43,
+        "col_max": 22
+      },
+      {
+        "row_min": 46,
+        "col_min": 24,
+        "row_max": 64,
+        "col_max": 34
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0147.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 44,
+        "col_min": 23,
+        "row_max": 53,
+        "col_max": 28
+      },
+      {
+        "row_min": 9,
+        "col_min": 15,
+        "row_max": 23,
+        "col_max": 18
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0148.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 47,
+        "col_min": 22,
+        "row_max": 57,
+        "col_max": 27
+      },
+      {
+        "row_min": 7,
+        "col_min": 4,
+        "row_max": 24,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0149.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 32,
+        "col_min": 18,
+        "row_max": 55,
+        "col_max": 21
+      },
+      {
+        "row_min": 11,
+        "col_min": 12,
+        "row_max": 24,
+        "col_max": 19
+      },
+      {
+        "row_min": 60,
+        "col_min": 14,
+        "row_max": 66,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0150.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 31,
+        "col_min": 2,
+        "row_max": 42,
+        "col_max": 6
+      },
+      {
+        "row_min": 61,
+        "col_min": 21,
+        "row_max": 79,
+        "col_max": 26
+      },
+      {
+        "row_min": 21,
+        "col_min": 3,
+        "row_max": 26,
+        "col_max": 6
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0151.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 55,
+        "col_min": 23,
+        "row_max": 67,
+        "col_max": 30
+      },
+      {
+        "row_min": 21,
+        "col_min": 2,
+        "row_max": 39,
+        "col_max": 5
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0152.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 45,
+        "col_min": 21,
+        "row_max": 56,
+        "col_max": 31
+      },
+      {
+        "row_min": 3,
+        "col_min": 3,
+        "row_max": 22,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0153.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 39,
+        "col_min": 15,
+        "row_max": 59,
+        "col_max": 26
+      },
+      {
+        "row_min": 9,
+        "col_min": 1,
+        "row_max": 17,
+        "col_max": 9
+      },
+      {
+        "row_min": 66,
+        "col_min": 23,
+        "row_max": 72,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0154.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 3,
+        "col_min": 22,
+        "row_max": 8,
+        "col_max": 27
+      },
+      {
+        "row_min": 59,
+        "col_min": 12,
+        "row_max": 79,
+        "col_max": 17
+      },
+      {
+        "row_min": 33,
+        "col_min": 6,
+        "row_max": 37,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0155.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 51,
+        "col_min": 18,
+        "row_max": 65,
+        "col_max": 23
+      },
+      {
+        "row_min": 19,
+        "col_min": 29,
+        "row_max": 36,
+        "col_max": 38
+      },
+      {
+        "row_min": 74,
+        "col_min": 10,
+        "row_max": 78,
+        "col_max": 16
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0156.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 58,
+        "col_min": 21,
+        "row_max": 67,
+        "col_max": 31
+      },
+      {
+        "row_min": 13,
+        "col_min": 6,
+        "row_max": 21,
+        "col_max": 13
+      },
+      {
+        "row_min": 43,
+        "col_min": 3,
+        "row_max": 63,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0157.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 10,
+        "col_min": 2,
+        "row_max": 22,
+        "col_max": 5
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0158.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 42,
+        "col_min": 27,
+        "row_max": 61,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0159.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 13,
+        "col_min": 24,
+        "row_max": 31,
+        "col_max": 26
+      },
+      {
+        "row_min": 47,
+        "col_min": 22,
+        "row_max": 53,
+        "col_max": 27
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0160.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 46,
+        "col_min": 18,
+        "row_max": 70,
+        "col_max": 25
+      },
+      {
+        "row_min": 10,
+        "col_min": 10,
+        "row_max": 15,
+        "col_max": 20
+      },
+      {
+        "row_min": 12,
+        "col_min": 29,
+        "row_max": 33,
+        "col_max": 34
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0161.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 14,
+        "col_min": 27,
+        "row_max": 38,
+        "col_max": 29
+      },
+      {
+        "row_min": 7,
+        "col_min": 13,
+        "row_max": 13,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0162.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 61,
+        "col_min": 2,
+        "row_max": 65,
+        "col_max": 11
+      },
+      {
+        "row_min": 19,
+        "col_min": 3,
+        "row_max": 32,
+        "col_max": 6
+      },
+      {
+        "row_min": 57,
+        "col_min": 25,
+        "row_max": 76,
+        "col_max": 34
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0163.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 30,
+        "col_min": 10,
+        "row_max": 46,
+        "col_max": 15
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0164.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 8,
+        "col_min": 30,
+        "row_max": 18,
+        "col_max": 36
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0165.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 36,
+        "col_min": 15,
+        "row_max": 51,
+        "col_max": 25
+      },
+      {
+        "row_min": 73,
+        "col_min": 1,
+        "row_max": 79,
+        "col_max": 6
+      },
+      {
+        "row_min": 16,
+        "col_min": 0,
+        "row_max": 38,
+        "col_max": 2
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0166.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 56,
+        "col_min": 16,
+        "row_max": 77,
+        "col_max": 25
+      },
+      {
+        "row_min": 70,
+        "col_min": 10,
+        "row_max": 74,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0167.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 66,
+        "col_min": 1,
+        "row_max": 79,
+        "col_max": 3
+      },
+      {
+        "row_min": 25,
+        "col_min": 31,
+        "row_max": 42,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0168.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 2,
+        "col_min": 1,
+        "row_max": 13,
+        "col_max": 8
+      },
+      {
+        "row_min": 17,
+        "col_min": 2,
+        "row_max": 26,
+        "col_max": 6
+      },
+      {
+        "row_min": 48,
+        "col_min": 0,
+        "row_max": 67,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0169.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 29,
+        "col_min": 31,
+        "row_max": 39,
+        "col_max": 34
+      },
+      {
+        "row_min": 5,
+        "col_min": 8,
+        "row_max": 26,
+        "col_max": 19
+      },
+      {
+        "row_min": 58,
+        "col_min": 29,
+        "row_max": 71,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0170.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 66,
+        "col_min": 21,
+        "row_max": 74,
+        "col_max": 29
+      },
+      {
+        "row_min": 25,
+        "col_min": 19,
+        "row_max": 29,
+        "col_max": 27
+      },
+      {
+        "row_min": 35,
+        "col_min": 6,
+        "row_max": 42,
+        "col_max": 9
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0171.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 10,
+        "col_min": 27,
+        "row_max": 27,
+        "col_max": 34
+      },
+      {
+        "row_min": 63,
+        "col_min": 23,
+        "row_max": 75,
+        "col_max": 33
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0172.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 12,
+        "row_max": 21,
+        "col_max": 15
+      },
+      {
+        "row_min": 63,
+        "col_min": 3,
+        "row_max": 78,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0173.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 40,
+        "col_min": 20,
+        "row_max": 57,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0174.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 64,
+        "col_min": 26,
+        "row_max": 68,
+        "col_max": 30
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0175.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 31,
+        "col_min": 16,
+        "row_max": 41,
+        "col_max": 26
+      },
+      {
+        "row_min": 52,
+        "col_min": 7,
+        "row_max": 60,
+        "col_max": 13
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0176.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 7,
+        "row_max": 42,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0177.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 54,
+        "col_min": 12,
+        "row_max": 78,
+        "col_max": 14
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0178.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 18,
+        "col_min": 2,
+        "row_max": 27,
+        "col_max": 8
+      },
+      {
+        "row_min": 63,
+        "col_min": 12,
+        "row_max": 73,
+        "col_max": 17
+      },
+      {
+        "row_min": 48,
+        "col_min": 34,
+        "row_max": 64,
+        "col_max": 36
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0179.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 2,
+        "row_max": 16,
+        "col_max": 7
+      },
+      {
+        "row_min": 55,
+        "col_min": 0,
+        "row_max": 77,
+        "col_max": 4
+      },
+      {
+        "row_min": 23,
+        "col_min": 16,
+        "row_max": 47,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0180.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 24,
+        "col_min": 4,
+        "row_max": 39,
+        "col_max": 15
+      },
+      {
+        "row_min": 32,
+        "col_min": 30,
+        "row_max": 40,
+        "col_max": 35
+      },
+      {
+        "row_min": 57,
+        "col_min": 28,
+        "row_max": 67,
+        "col_max": 34
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0181.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 50,
+        "col_min": 3,
+        "row_max": 64,
+        "col_max": 12
+      },
+      {
+        "row_min": 19,
+        "col_min": 27,
+        "row_max": 38,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0182.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 54,
+        "col_min": 1,
+        "row_max": 68,
+        "col_max": 3
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0183.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 2,
+        "col_min": 7,
+        "row_max": 14,
+        "col_max": 18
+      },
+      {
+        "row_min": 29,
+        "col_min": 2,
+        "row_max": 36,
+        "col_max": 11
+      },
+      {
+        "row_min": 52,
+        "col_min": 25,
+        "row_max": 71,
+        "col_max": 31
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0184.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 54,
+        "col_min": 10,
+        "row_max": 60,
+        "col_max": 18
+      },
+      {
+        "row_min": 54,
+        "col_min": 26,
+        "row_max": 72,
+        "col_max": 34
+      },
+      {
+        "row_min": 31,
+        "col_min": 26,
+        "row_max": 46,
+        "col_max": 32
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0185.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 62,
+        "col_min": 11,
+        "row_max": 73,
+        "col_max": 21
+      },
+      {
+        "row_min": 13,
+        "col_min": 24,
+        "row_max": 32,
+        "col_max": 30
+      },
+      {
+        "row_min": 1,
+        "col_min": 2,
+        "row_max": 16,
+        "col_max": 11
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0186.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 30,
+        "row_max": 18,
+        "col_max": 39
+      },
+      {
+        "row_min": 49,
+        "col_min": 26,
+        "row_max": 71,
+        "col_max": 29
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0187.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 53,
+        "col_min": 8,
+        "row_max": 71,
+        "col_max": 16
+      },
+      {
+        "row_min": 51,
+        "col_min": 21,
+        "row_max": 60,
+        "col_max": 25
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0188.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 2,
+        "col_min": 9,
+        "row_max": 8,
+        "col_max": 15
+      },
+      {
+        "row_min": 16,
+        "col_min": 18,
+        "row_max": 39,
+        "col_max": 23
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0189.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 33,
+        "col_min": 4,
+        "row_max": 49,
+        "col_max": 6
+      },
+      {
+        "row_min": 42,
+        "col_min": 18,
+        "row_max": 50,
+        "col_max": 24
+      },
+      {
+        "row_min": 36,
+        "col_min": 30,
+        "row_max": 57,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0190.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 0,
+        "col_min": 3,
+        "row_max": 12,
+        "col_max": 8
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0191.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 43,
+        "col_min": 20,
+        "row_max": 58,
+        "col_max": 28
+      },
+      {
+        "row_min": 70,
+        "col_min": 17,
+        "row_max": 76,
+        "col_max": 19
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0192.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 6,
+        "col_min": 14,
+        "row_max": 12,
+        "col_max": 23
+      },
+      {
+        "row_min": 41,
+        "col_min": 16,
+        "row_max": 45,
+        "col_max": 21
+      },
+      {
+        "row_min": 52,
+        "col_min": 6,
+        "row_max": 64,
+        "col_max": 12
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0193.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 62,
+        "col_min": 19,
+        "row_max": 71,
+        "col_max": 21
+      },
+      {
+        "row_min": 0,
+        "col_min": 12,
+        "row_max": 19,
+        "col_max": 21
+      },
+      {
+        "row_min": 40,
+        "col_min": 33,
+        "row_max": 61,
+        "col_max": 38
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0194.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 5,
+        "col_min": 26,
+        "row_max": 17,
+        "col_max": 30
+      },
+      {
+        "row_min": 11,
+        "col_min": 2,
+        "row_max": 32,
+        "col_max": 6
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0195.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 39,
+        "col_min": 17,
+        "row_max": 44,
+        "col_max": 26
+      },
+      {
+        "row_min": 52,
+        "col_min": 2,
+        "row_max": 72,
+        "col_max": 7
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0196.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 46,
+        "col_min": 5,
+        "row_max": 62,
+        "col_max": 13
+      },
+      {
+        "row_min": 25,
+        "col_min": 18,
+        "row_max": 33,
+        "col_max": 23
+      },
+      {
+        "row_min": 12,
+        "col_min": 32,
+        "row_max": 18,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0197.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 25,
+        "col_min": 3,
+        "row_max": 43,
+        "col_max": 10
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0198.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 9,
+        "col_min": 1,
+        "row_max": 30,
+        "col_max": 5
+      },
+      {
+        "row_min": 9,
+        "col_min": 13,
+        "row_max": 24,
+        "col_max": 16
+      },
+      {
+        "row_min": 18,
+        "col_min": 31,
+        "row_max": 42,
+        "col_max": 35
+      }
+    ]
+  },
+  {
+    "file": "data/synthetic/synthetic_0199.xlsx",
+    "sheet": "Sheet1",
+    "tables": [
+      {
+        "row_min": 51,
+        "col_min": 26,
+        "row_max": 59,
+        "col_max": 32
+      },
+      {
+        "row_min": 62,
+        "col_min": 17,
+        "row_max": 70,
+        "col_max": 25
+      },
+      {
+        "row_min": 8,
+        "col_min": 13,
+        "row_max": 21,
+        "col_max": 20
+      }
+    ]
+  }
+]

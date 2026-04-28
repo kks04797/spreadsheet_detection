@@ -1,0 +1,15 @@
+I want to build a model that detects tables in files in the xlsx, csv, or xlsm format.
+
+The idea is to replicate TableSense mentioned here in this paper - https://arxiv.org/pdf/2106.13500.
+
+Keep in mind that if there is something even more current and useful for this use case then feel free to implement that.
+
+Give me the entire pipeline written is python. This should include data load, feature extraction, the model architecture, training code, validation code, table masking, table extraction and inferencing code.
+
+
+
+Also generate the standard .md files that Claude generates for any project with comprehensive and clear instructions.
+
+
+
+Pay extra attention to feature engineering and model architecture as these are important pieces for a robust model.

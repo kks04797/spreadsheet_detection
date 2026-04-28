@@ -1,0 +1,128 @@
+# ============================================================
+# Spreadsheet Table Detector — Configuration
+# Based on TableSense (Dong et al., 2019/2021) + enhancements
+# ============================================================
+
+data:
+  train_dir: "data/train"
+  val_dir: "data/val"
+  test_dir: "data/test"
+  annotation_file: "data/annotations_synthetic.json"
+  supported_formats: ["xlsx", "xlsm", "csv"]
+  max_sheet_rows: 512
+  max_sheet_cols: 256
+  # Padding applied to sheets smaller than minimum
+  min_sheet_rows: 8
+  min_sheet_cols: 8
+
+features:
+  # 30-channel cell featurization (extended from TableSense's 20)
+  num_channels: 30
+  # Value string features (7)
+  use_value_nonempty: true
+  use_value_length: true
+  use_value_digit_ratio: true
+  use_value_letter_ratio: true
+  use_value_has_percent: true
+  use_value_has_decimal: true
+  use_value_is_numeric: true
+  # Data format features (5)
+  use_fmt_is_numeric: true
+  use_fmt_is_date: true
+  use_fmt_is_time: true
+  use_fmt_template_length: true
+  use_fmt_is_currency: true
+  # Cell format features (10)
+  use_bg_color: true
+  use_font_color: true
+  use_bold: true
+  use_italic: true
+  use_border_left: true
+  use_border_top: true
+  use_border_right: true
+  use_border_bottom: true
+  use_merged_h: true
+  use_merged_v: true
+  # Structural features (5)
+  use_indent_level: true
+  use_wrap_text: true
+  use_formula: true
+  use_hyperlink: true
+  use_row_height_outlier: true
+  # Positional / neighborhood features (3)
+  use_col_width_outlier: true
+  use_is_empty_row: true
+  use_is_empty_col: true
+
+model:
+  backbone: "resnet50"          # resnet18 | resnet34 | resnet50
+  pretrained: false             # No ImageNet pretrain (different domain)
+  fpn_out_channels: 256
+  rpn_anchor_sizes: [[16], [32], [64], [128], [256]]
+  # One list per FPN level (P2..P6). If you want the same ratios everywhere, repeat it.
+  rpn_aspect_ratios: [[0.5, 1.0, 2.0], [0.5, 1.0, 2.0], [0.5, 1.0, 2.0], [0.5, 1.0, 2.0], [0.5, 1.0, 2.0]]
+  rpn_fg_iou_thresh: 0.7
+  rpn_bg_iou_thresh: 0.3
+  rpn_batch_size_per_image: 256
+  rpn_positive_fraction: 0.5
+  rpn_nms_thresh: 0.7
+  rpn_pre_nms_top_n_train: 2000
+  rpn_post_nms_top_n_train: 1000
+  rpn_pre_nms_top_n_test: 1000
+  rpn_post_nms_top_n_test: 300
+  box_head_out_channels: 1024
+  num_classes: 2               # background + table
+  # PBR (Precise Bounding Box Regression) settings
+  pbr_k: 3                     # tolerance parameter k (cells)
+  pbr_enabled: true
+  # Segmentation head
+  mask_head_layers: 4
+  mask_predictor_in_channels: 256
+  mask_dim: 28
+  # Detection thresholds
+  score_thresh: 0.5
+  nms_thresh: 0.3
+  detections_per_img: 50
+
+training:
+  epochs: 10
+  batch_size: 1                # Forced to 1 due to variable sheet sizes
+  learning_rate: 0.001
+  lr_scheduler: "cosine"       # step | cosine | plateau
+  lr_step_size: 20
+  lr_gamma: 0.1
+  weight_decay: 0.0001
+  momentum: 0.9
+  optimizer: "adamw"           # sgd | adamw
+  grad_clip: 5.0
+  warmup_epochs: 3
+  # Loss weights
+  loss_rpn_cls_weight: 1.0
+  loss_rpn_bbox_weight: 1.0
+  loss_cls_weight: 1.0
+  loss_box_reg_weight: 1.0
+  loss_mask_weight: 1.0
+  loss_pbr_weight: 0.5
+  # Checkpointing
+  save_dir: "outputs/checkpoints"
+  save_every_n_epochs: 5
+  best_metric: "val_recall_eob2"
+
+validation:
+  eob_threshold: 2             # EoB-2 metric from TableSense paper
+  iou_threshold: 0.5
+  score_threshold: 0.5
+
+active_learning:
+  enabled: false
+  uncertainty_threshold: 0.6
+  batch_size: 100              # Sheets to label per iteration
+
+logging:
+  log_dir: "outputs/logs"
+  log_every_n_steps: 10
+  tensorboard: true
+
+seed: 42
+device: "cuda"                 # cuda | cpu | mps
+num_workers: 4

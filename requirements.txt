@@ -1,0 +1,39 @@
+# ============================================================
+# SpreadsheetTableDetector — Python dependencies
+# Python >= 3.9 recommended
+# ============================================================
+
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Spreadsheet parsing
+openpyxl>=3.1.2
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Data handling
+pandas>=2.0.0
+
+# Config
+pyyaml>=6.0.1
+
+# Training utilities
+tensorboard>=2.14.0
+
+# Progress bars (optional but nice)
+tqdm>=4.66.0
+
+# Visualization / reporting (optional)
+matplotlib>=3.7.0
+Pillow>=10.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Notebooks (optional)
+jupyter>=1.0.0
+ipykernel>=6.25.0
